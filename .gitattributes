@@ -1,0 +1,6 @@
+# Preserve exact firmware file bytes (disable CRLF/LF conversion) so SHA-256 matches catalog.json
+*.hex binary
+*.bin binary
+*.ps1 text eol=crlf
+*.json text eol=lf
+*.md text eol=lf
