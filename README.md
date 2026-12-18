@@ -23,8 +23,8 @@
 | `fire4000_sub0` ~ `fire4000_sub4` | FIRE4000 (`0x4000`) | Tango 标准版及衍生子系列 1~4 |
 | `fire8000_sub0` ~ `fire8000_sub4` | FIRE8000 (`0x8000`) | 标准版及衍生子系列 1~4 |
 | `henrich_env_sub0` | Henrich 环境传感器 (`0x0400`) | 暂无衍生 |
-| `henrich_anemo_sub0` | Henrich 风速计集成环境传感器 (`0x0500`) | 暂无衍生 |
+| `henrich_wind_env_sub0` | Henrich 风速计集成环境传感器 (`0x0500`) | 暂无衍生 |
 | `daylight_scope_sub0` | 白光瞄准 (`0x0600`) | 暂无衍生 |
-| `fire_control_scope_sub0` | 火控瞄准镜 (`0x0700`) | 暂无衍生 |
+| `fcs_scope_sub0` | 火控瞄准镜 (`0x0700`) | 暂无衍生 |
 
-> 其余 `#08 ~ #30` 系列通道均已按 `series08_sub0` ~ `series30_sub4` 预置在 `catalog.json` 中。
+> 其余 `#08 ~ #30` 系列通道均已按 `series_08_sub0` ~ `series_30_sub4` 预置在 `catalog.json` 中。
