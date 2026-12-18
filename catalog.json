@@ -1,0 +1,2707 @@
+{
+    "schema_version":  2,
+    "updated":  "2026-12-18 11:00:00",
+    "description":  "TangoInnos 30x5 Series Host-Only Cloud Firmware Catalog",
+    "channels":  {
+                     "fire2000_sub0":  {
+                                           "series_index":  1,
+                                           "series_id":  "0x2000",
+                                           "customer_sku":  "0x0000",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE2000",
+                                           "sub_name":  "标准版 (sub0)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire2000_sub1":  {
+                                           "series_index":  1,
+                                           "series_id":  "0x2000",
+                                           "customer_sku":  "0x0001",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE2000",
+                                           "sub_name":  "衍生子系列 1 (sub1)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire2000_sub2":  {
+                                           "series_index":  1,
+                                           "series_id":  "0x2000",
+                                           "customer_sku":  "0x0002",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE2000",
+                                           "sub_name":  "衍生子系列 2 (sub2)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire2000_sub3":  {
+                                           "series_index":  1,
+                                           "series_id":  "0x2000",
+                                           "customer_sku":  "0x0003",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE2000",
+                                           "sub_name":  "衍生子系列 3 (sub3)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire2000_sub4":  {
+                                           "series_index":  1,
+                                           "series_id":  "0x2000",
+                                           "customer_sku":  "0x0004",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE2000",
+                                           "sub_name":  "衍生子系列 4 (sub4)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire4000_sub0":  {
+                                           "series_index":  2,
+                                           "series_id":  "0x4000",
+                                           "customer_sku":  "0x0000",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE4000",
+                                           "sub_name":  "Tango 标准版",
+                                           "enabled":  true,
+                                           "host":  {
+                                                        "version":  "2.1.3",
+                                                        "date":  "2026-12-18",
+                                                        "notes":  "• 菜单与编辑按键优化：K2长按进/退菜单，K3长按进编辑，K3短按切下一项\n• AB Quantum 测距结果与 M/Y 单位双向同步对齐\n• 兼容免按电源键全自动 OTA 升级",
+                                                        "url":  "https://raw.githubusercontent.com/181duan0/tangoinnos-firmware/main/firmware/fire4000_sub0/v2.1.3_Tango.hex",
+                                                        "sha256":  "41e9fd8840770b2c9bcc208d6ec1bfa4d635f8a5ecd557af714154043f745896",
+                                                        "size":  435027
+                                                    }
+                                       },
+                     "fire4000_sub1":  {
+                                           "series_index":  2,
+                                           "series_id":  "0x4000",
+                                           "customer_sku":  "0x0001",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE4000",
+                                           "sub_name":  "衍生子系列 1 (sub1)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire4000_sub2":  {
+                                           "series_index":  2,
+                                           "series_id":  "0x4000",
+                                           "customer_sku":  "0x0002",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE4000",
+                                           "sub_name":  "衍生子系列 2 (sub2)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire4000_sub3":  {
+                                           "series_index":  2,
+                                           "series_id":  "0x4000",
+                                           "customer_sku":  "0x0003",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE4000",
+                                           "sub_name":  "衍生子系列 3 (sub3)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire4000_sub4":  {
+                                           "series_index":  2,
+                                           "series_id":  "0x4000",
+                                           "customer_sku":  "0x0004",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE4000",
+                                           "sub_name":  "衍生子系列 4 (sub4)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire8000_sub0":  {
+                                           "series_index":  3,
+                                           "series_id":  "0x8000",
+                                           "customer_sku":  "0x0000",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE8000",
+                                           "sub_name":  "标准版 (sub0)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire8000_sub1":  {
+                                           "series_index":  3,
+                                           "series_id":  "0x8000",
+                                           "customer_sku":  "0x0001",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE8000",
+                                           "sub_name":  "衍生子系列 1 (sub1)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire8000_sub2":  {
+                                           "series_index":  3,
+                                           "series_id":  "0x8000",
+                                           "customer_sku":  "0x0002",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE8000",
+                                           "sub_name":  "衍生子系列 2 (sub2)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire8000_sub3":  {
+                                           "series_index":  3,
+                                           "series_id":  "0x8000",
+                                           "customer_sku":  "0x0003",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE8000",
+                                           "sub_name":  "衍生子系列 3 (sub3)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "fire8000_sub4":  {
+                                           "series_index":  3,
+                                           "series_id":  "0x8000",
+                                           "customer_sku":  "0x0004",
+                                           "hw_rev":  "0x10",
+                                           "mcu_arch":  "0x0582",
+                                           "series_name":  "FIRE8000",
+                                           "sub_name":  "衍生子系列 4 (sub4)",
+                                           "enabled":  false,
+                                           "host":  {
+                                                        "version":  "",
+                                                        "date":  "",
+                                                        "notes":  "",
+                                                        "url":  "",
+                                                        "sha256":  "",
+                                                        "size":  0
+                                                    }
+                                       },
+                     "henrich_env_sub0":  {
+                                              "series_index":  4,
+                                              "series_id":  "0x0400",
+                                              "customer_sku":  "0x0000",
+                                              "hw_rev":  "0x10",
+                                              "mcu_arch":  "0x0582",
+                                              "series_name":  "Henrich 环境传感器",
+                                              "sub_name":  "标准版 (sub0)",
+                                              "enabled":  false,
+                                              "host":  {
+                                                           "version":  "",
+                                                           "date":  "",
+                                                           "notes":  "",
+                                                           "url":  "",
+                                                           "sha256":  "",
+                                                           "size":  0
+                                                       }
+                                          },
+                     "henrich_env_sub1":  {
+                                              "series_index":  4,
+                                              "series_id":  "0x0400",
+                                              "customer_sku":  "0x0001",
+                                              "hw_rev":  "0x10",
+                                              "mcu_arch":  "0x0582",
+                                              "series_name":  "Henrich 环境传感器",
+                                              "sub_name":  "衍生子系列 1 (sub1)",
+                                              "enabled":  false,
+                                              "host":  {
+                                                           "version":  "",
+                                                           "date":  "",
+                                                           "notes":  "",
+                                                           "url":  "",
+                                                           "sha256":  "",
+                                                           "size":  0
+                                                       }
+                                          },
+                     "henrich_env_sub2":  {
+                                              "series_index":  4,
+                                              "series_id":  "0x0400",
+                                              "customer_sku":  "0x0002",
+                                              "hw_rev":  "0x10",
+                                              "mcu_arch":  "0x0582",
+                                              "series_name":  "Henrich 环境传感器",
+                                              "sub_name":  "衍生子系列 2 (sub2)",
+                                              "enabled":  false,
+                                              "host":  {
+                                                           "version":  "",
+                                                           "date":  "",
+                                                           "notes":  "",
+                                                           "url":  "",
+                                                           "sha256":  "",
+                                                           "size":  0
+                                                       }
+                                          },
+                     "henrich_env_sub3":  {
+                                              "series_index":  4,
+                                              "series_id":  "0x0400",
+                                              "customer_sku":  "0x0003",
+                                              "hw_rev":  "0x10",
+                                              "mcu_arch":  "0x0582",
+                                              "series_name":  "Henrich 环境传感器",
+                                              "sub_name":  "衍生子系列 3 (sub3)",
+                                              "enabled":  false,
+                                              "host":  {
+                                                           "version":  "",
+                                                           "date":  "",
+                                                           "notes":  "",
+                                                           "url":  "",
+                                                           "sha256":  "",
+                                                           "size":  0
+                                                       }
+                                          },
+                     "henrich_env_sub4":  {
+                                              "series_index":  4,
+                                              "series_id":  "0x0400",
+                                              "customer_sku":  "0x0004",
+                                              "hw_rev":  "0x10",
+                                              "mcu_arch":  "0x0582",
+                                              "series_name":  "Henrich 环境传感器",
+                                              "sub_name":  "衍生子系列 4 (sub4)",
+                                              "enabled":  false,
+                                              "host":  {
+                                                           "version":  "",
+                                                           "date":  "",
+                                                           "notes":  "",
+                                                           "url":  "",
+                                                           "sha256":  "",
+                                                           "size":  0
+                                                       }
+                                          },
+                     "henrich_wind_env_sub0":  {
+                                                   "series_index":  5,
+                                                   "series_id":  "0x0500",
+                                                   "customer_sku":  "0x0000",
+                                                   "hw_rev":  "0x10",
+                                                   "mcu_arch":  "0x0582",
+                                                   "series_name":  "Henrich 风速计集成环境传感器",
+                                                   "sub_name":  "标准版 (sub0)",
+                                                   "enabled":  false,
+                                                   "host":  {
+                                                                "version":  "",
+                                                                "date":  "",
+                                                                "notes":  "",
+                                                                "url":  "",
+                                                                "sha256":  "",
+                                                                "size":  0
+                                                            }
+                                               },
+                     "henrich_wind_env_sub1":  {
+                                                   "series_index":  5,
+                                                   "series_id":  "0x0500",
+                                                   "customer_sku":  "0x0001",
+                                                   "hw_rev":  "0x10",
+                                                   "mcu_arch":  "0x0582",
+                                                   "series_name":  "Henrich 风速计集成环境传感器",
+                                                   "sub_name":  "衍生子系列 1 (sub1)",
+                                                   "enabled":  false,
+                                                   "host":  {
+                                                                "version":  "",
+                                                                "date":  "",
+                                                                "notes":  "",
+                                                                "url":  "",
+                                                                "sha256":  "",
+                                                                "size":  0
+                                                            }
+                                               },
+                     "henrich_wind_env_sub2":  {
+                                                   "series_index":  5,
+                                                   "series_id":  "0x0500",
+                                                   "customer_sku":  "0x0002",
+                                                   "hw_rev":  "0x10",
+                                                   "mcu_arch":  "0x0582",
+                                                   "series_name":  "Henrich 风速计集成环境传感器",
+                                                   "sub_name":  "衍生子系列 2 (sub2)",
+                                                   "enabled":  false,
+                                                   "host":  {
+                                                                "version":  "",
+                                                                "date":  "",
+                                                                "notes":  "",
+                                                                "url":  "",
+                                                                "sha256":  "",
+                                                                "size":  0
+                                                            }
+                                               },
+                     "henrich_wind_env_sub3":  {
+                                                   "series_index":  5,
+                                                   "series_id":  "0x0500",
+                                                   "customer_sku":  "0x0003",
+                                                   "hw_rev":  "0x10",
+                                                   "mcu_arch":  "0x0582",
+                                                   "series_name":  "Henrich 风速计集成环境传感器",
+                                                   "sub_name":  "衍生子系列 3 (sub3)",
+                                                   "enabled":  false,
+                                                   "host":  {
+                                                                "version":  "",
+                                                                "date":  "",
+                                                                "notes":  "",
+                                                                "url":  "",
+                                                                "sha256":  "",
+                                                                "size":  0
+                                                            }
+                                               },
+                     "henrich_wind_env_sub4":  {
+                                                   "series_index":  5,
+                                                   "series_id":  "0x0500",
+                                                   "customer_sku":  "0x0004",
+                                                   "hw_rev":  "0x10",
+                                                   "mcu_arch":  "0x0582",
+                                                   "series_name":  "Henrich 风速计集成环境传感器",
+                                                   "sub_name":  "衍生子系列 4 (sub4)",
+                                                   "enabled":  false,
+                                                   "host":  {
+                                                                "version":  "",
+                                                                "date":  "",
+                                                                "notes":  "",
+                                                                "url":  "",
+                                                                "sha256":  "",
+                                                                "size":  0
+                                                            }
+                                               },
+                     "daylight_scope_sub0":  {
+                                                 "series_index":  6,
+                                                 "series_id":  "0x0600",
+                                                 "customer_sku":  "0x0000",
+                                                 "hw_rev":  "0x10",
+                                                 "mcu_arch":  "0x0582",
+                                                 "series_name":  "白光瞄准",
+                                                 "sub_name":  "标准版 (sub0)",
+                                                 "enabled":  false,
+                                                 "host":  {
+                                                              "version":  "",
+                                                              "date":  "",
+                                                              "notes":  "",
+                                                              "url":  "",
+                                                              "sha256":  "",
+                                                              "size":  0
+                                                          }
+                                             },
+                     "daylight_scope_sub1":  {
+                                                 "series_index":  6,
+                                                 "series_id":  "0x0600",
+                                                 "customer_sku":  "0x0001",
+                                                 "hw_rev":  "0x10",
+                                                 "mcu_arch":  "0x0582",
+                                                 "series_name":  "白光瞄准",
+                                                 "sub_name":  "衍生子系列 1 (sub1)",
+                                                 "enabled":  false,
+                                                 "host":  {
+                                                              "version":  "",
+                                                              "date":  "",
+                                                              "notes":  "",
+                                                              "url":  "",
+                                                              "sha256":  "",
+                                                              "size":  0
+                                                          }
+                                             },
+                     "daylight_scope_sub2":  {
+                                                 "series_index":  6,
+                                                 "series_id":  "0x0600",
+                                                 "customer_sku":  "0x0002",
+                                                 "hw_rev":  "0x10",
+                                                 "mcu_arch":  "0x0582",
+                                                 "series_name":  "白光瞄准",
+                                                 "sub_name":  "衍生子系列 2 (sub2)",
+                                                 "enabled":  false,
+                                                 "host":  {
+                                                              "version":  "",
+                                                              "date":  "",
+                                                              "notes":  "",
+                                                              "url":  "",
+                                                              "sha256":  "",
+                                                              "size":  0
+                                                          }
+                                             },
+                     "daylight_scope_sub3":  {
+                                                 "series_index":  6,
+                                                 "series_id":  "0x0600",
+                                                 "customer_sku":  "0x0003",
+                                                 "hw_rev":  "0x10",
+                                                 "mcu_arch":  "0x0582",
+                                                 "series_name":  "白光瞄准",
+                                                 "sub_name":  "衍生子系列 3 (sub3)",
+                                                 "enabled":  false,
+                                                 "host":  {
+                                                              "version":  "",
+                                                              "date":  "",
+                                                              "notes":  "",
+                                                              "url":  "",
+                                                              "sha256":  "",
+                                                              "size":  0
+                                                          }
+                                             },
+                     "daylight_scope_sub4":  {
+                                                 "series_index":  6,
+                                                 "series_id":  "0x0600",
+                                                 "customer_sku":  "0x0004",
+                                                 "hw_rev":  "0x10",
+                                                 "mcu_arch":  "0x0582",
+                                                 "series_name":  "白光瞄准",
+                                                 "sub_name":  "衍生子系列 4 (sub4)",
+                                                 "enabled":  false,
+                                                 "host":  {
+                                                              "version":  "",
+                                                              "date":  "",
+                                                              "notes":  "",
+                                                              "url":  "",
+                                                              "sha256":  "",
+                                                              "size":  0
+                                                          }
+                                             },
+                     "fcs_scope_sub0":  {
+                                            "series_index":  7,
+                                            "series_id":  "0x0700",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "火控瞄准镜",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "fcs_scope_sub1":  {
+                                            "series_index":  7,
+                                            "series_id":  "0x0700",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "火控瞄准镜",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "fcs_scope_sub2":  {
+                                            "series_index":  7,
+                                            "series_id":  "0x0700",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "火控瞄准镜",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "fcs_scope_sub3":  {
+                                            "series_index":  7,
+                                            "series_id":  "0x0700",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "火控瞄准镜",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "fcs_scope_sub4":  {
+                                            "series_index":  7,
+                                            "series_id":  "0x0700",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "火控瞄准镜",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_08_sub0":  {
+                                            "series_index":  8,
+                                            "series_id":  "0x0800",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #08 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_08_sub1":  {
+                                            "series_index":  8,
+                                            "series_id":  "0x0800",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #08 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_08_sub2":  {
+                                            "series_index":  8,
+                                            "series_id":  "0x0800",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #08 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_08_sub3":  {
+                                            "series_index":  8,
+                                            "series_id":  "0x0800",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #08 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_08_sub4":  {
+                                            "series_index":  8,
+                                            "series_id":  "0x0800",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #08 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_09_sub0":  {
+                                            "series_index":  9,
+                                            "series_id":  "0x0900",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #09 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_09_sub1":  {
+                                            "series_index":  9,
+                                            "series_id":  "0x0900",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #09 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_09_sub2":  {
+                                            "series_index":  9,
+                                            "series_id":  "0x0900",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #09 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_09_sub3":  {
+                                            "series_index":  9,
+                                            "series_id":  "0x0900",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #09 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_09_sub4":  {
+                                            "series_index":  9,
+                                            "series_id":  "0x0900",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #09 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_10_sub0":  {
+                                            "series_index":  10,
+                                            "series_id":  "0x0A00",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #10 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_10_sub1":  {
+                                            "series_index":  10,
+                                            "series_id":  "0x0A00",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #10 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_10_sub2":  {
+                                            "series_index":  10,
+                                            "series_id":  "0x0A00",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #10 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_10_sub3":  {
+                                            "series_index":  10,
+                                            "series_id":  "0x0A00",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #10 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_10_sub4":  {
+                                            "series_index":  10,
+                                            "series_id":  "0x0A00",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #10 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_11_sub0":  {
+                                            "series_index":  11,
+                                            "series_id":  "0x0B00",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #11 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_11_sub1":  {
+                                            "series_index":  11,
+                                            "series_id":  "0x0B00",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #11 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_11_sub2":  {
+                                            "series_index":  11,
+                                            "series_id":  "0x0B00",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #11 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_11_sub3":  {
+                                            "series_index":  11,
+                                            "series_id":  "0x0B00",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #11 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_11_sub4":  {
+                                            "series_index":  11,
+                                            "series_id":  "0x0B00",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #11 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_12_sub0":  {
+                                            "series_index":  12,
+                                            "series_id":  "0x0C00",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #12 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_12_sub1":  {
+                                            "series_index":  12,
+                                            "series_id":  "0x0C00",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #12 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_12_sub2":  {
+                                            "series_index":  12,
+                                            "series_id":  "0x0C00",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #12 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_12_sub3":  {
+                                            "series_index":  12,
+                                            "series_id":  "0x0C00",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #12 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_12_sub4":  {
+                                            "series_index":  12,
+                                            "series_id":  "0x0C00",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #12 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_13_sub0":  {
+                                            "series_index":  13,
+                                            "series_id":  "0x0D00",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #13 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_13_sub1":  {
+                                            "series_index":  13,
+                                            "series_id":  "0x0D00",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #13 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_13_sub2":  {
+                                            "series_index":  13,
+                                            "series_id":  "0x0D00",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #13 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_13_sub3":  {
+                                            "series_index":  13,
+                                            "series_id":  "0x0D00",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #13 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_13_sub4":  {
+                                            "series_index":  13,
+                                            "series_id":  "0x0D00",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #13 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_14_sub0":  {
+                                            "series_index":  14,
+                                            "series_id":  "0x0E00",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #14 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_14_sub1":  {
+                                            "series_index":  14,
+                                            "series_id":  "0x0E00",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #14 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_14_sub2":  {
+                                            "series_index":  14,
+                                            "series_id":  "0x0E00",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #14 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_14_sub3":  {
+                                            "series_index":  14,
+                                            "series_id":  "0x0E00",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #14 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_14_sub4":  {
+                                            "series_index":  14,
+                                            "series_id":  "0x0E00",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #14 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_15_sub0":  {
+                                            "series_index":  15,
+                                            "series_id":  "0x0F00",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #15 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_15_sub1":  {
+                                            "series_index":  15,
+                                            "series_id":  "0x0F00",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #15 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_15_sub2":  {
+                                            "series_index":  15,
+                                            "series_id":  "0x0F00",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #15 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_15_sub3":  {
+                                            "series_index":  15,
+                                            "series_id":  "0x0F00",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #15 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_15_sub4":  {
+                                            "series_index":  15,
+                                            "series_id":  "0x0F00",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #15 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_16_sub0":  {
+                                            "series_index":  16,
+                                            "series_id":  "0x1000",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #16 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_16_sub1":  {
+                                            "series_index":  16,
+                                            "series_id":  "0x1000",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #16 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_16_sub2":  {
+                                            "series_index":  16,
+                                            "series_id":  "0x1000",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #16 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_16_sub3":  {
+                                            "series_index":  16,
+                                            "series_id":  "0x1000",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #16 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_16_sub4":  {
+                                            "series_index":  16,
+                                            "series_id":  "0x1000",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #16 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_17_sub0":  {
+                                            "series_index":  17,
+                                            "series_id":  "0x1100",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #17 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_17_sub1":  {
+                                            "series_index":  17,
+                                            "series_id":  "0x1100",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #17 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_17_sub2":  {
+                                            "series_index":  17,
+                                            "series_id":  "0x1100",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #17 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_17_sub3":  {
+                                            "series_index":  17,
+                                            "series_id":  "0x1100",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #17 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_17_sub4":  {
+                                            "series_index":  17,
+                                            "series_id":  "0x1100",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #17 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_18_sub0":  {
+                                            "series_index":  18,
+                                            "series_id":  "0x1200",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #18 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_18_sub1":  {
+                                            "series_index":  18,
+                                            "series_id":  "0x1200",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #18 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_18_sub2":  {
+                                            "series_index":  18,
+                                            "series_id":  "0x1200",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #18 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_18_sub3":  {
+                                            "series_index":  18,
+                                            "series_id":  "0x1200",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #18 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_18_sub4":  {
+                                            "series_index":  18,
+                                            "series_id":  "0x1200",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #18 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_19_sub0":  {
+                                            "series_index":  19,
+                                            "series_id":  "0x1300",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #19 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_19_sub1":  {
+                                            "series_index":  19,
+                                            "series_id":  "0x1300",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #19 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_19_sub2":  {
+                                            "series_index":  19,
+                                            "series_id":  "0x1300",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #19 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_19_sub3":  {
+                                            "series_index":  19,
+                                            "series_id":  "0x1300",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #19 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_19_sub4":  {
+                                            "series_index":  19,
+                                            "series_id":  "0x1300",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #19 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_20_sub0":  {
+                                            "series_index":  20,
+                                            "series_id":  "0x1400",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #20 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_20_sub1":  {
+                                            "series_index":  20,
+                                            "series_id":  "0x1400",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #20 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_20_sub2":  {
+                                            "series_index":  20,
+                                            "series_id":  "0x1400",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #20 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_20_sub3":  {
+                                            "series_index":  20,
+                                            "series_id":  "0x1400",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #20 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_20_sub4":  {
+                                            "series_index":  20,
+                                            "series_id":  "0x1400",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #20 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_21_sub0":  {
+                                            "series_index":  21,
+                                            "series_id":  "0x1500",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #21 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_21_sub1":  {
+                                            "series_index":  21,
+                                            "series_id":  "0x1500",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #21 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_21_sub2":  {
+                                            "series_index":  21,
+                                            "series_id":  "0x1500",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #21 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_21_sub3":  {
+                                            "series_index":  21,
+                                            "series_id":  "0x1500",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #21 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_21_sub4":  {
+                                            "series_index":  21,
+                                            "series_id":  "0x1500",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #21 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_22_sub0":  {
+                                            "series_index":  22,
+                                            "series_id":  "0x1600",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #22 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_22_sub1":  {
+                                            "series_index":  22,
+                                            "series_id":  "0x1600",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #22 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_22_sub2":  {
+                                            "series_index":  22,
+                                            "series_id":  "0x1600",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #22 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_22_sub3":  {
+                                            "series_index":  22,
+                                            "series_id":  "0x1600",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #22 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_22_sub4":  {
+                                            "series_index":  22,
+                                            "series_id":  "0x1600",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #22 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_23_sub0":  {
+                                            "series_index":  23,
+                                            "series_id":  "0x1700",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #23 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_23_sub1":  {
+                                            "series_index":  23,
+                                            "series_id":  "0x1700",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #23 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_23_sub2":  {
+                                            "series_index":  23,
+                                            "series_id":  "0x1700",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #23 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_23_sub3":  {
+                                            "series_index":  23,
+                                            "series_id":  "0x1700",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #23 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_23_sub4":  {
+                                            "series_index":  23,
+                                            "series_id":  "0x1700",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #23 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_24_sub0":  {
+                                            "series_index":  24,
+                                            "series_id":  "0x1800",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #24 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_24_sub1":  {
+                                            "series_index":  24,
+                                            "series_id":  "0x1800",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #24 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_24_sub2":  {
+                                            "series_index":  24,
+                                            "series_id":  "0x1800",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #24 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_24_sub3":  {
+                                            "series_index":  24,
+                                            "series_id":  "0x1800",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #24 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_24_sub4":  {
+                                            "series_index":  24,
+                                            "series_id":  "0x1800",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #24 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_25_sub0":  {
+                                            "series_index":  25,
+                                            "series_id":  "0x1900",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #25 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_25_sub1":  {
+                                            "series_index":  25,
+                                            "series_id":  "0x1900",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #25 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_25_sub2":  {
+                                            "series_index":  25,
+                                            "series_id":  "0x1900",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #25 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_25_sub3":  {
+                                            "series_index":  25,
+                                            "series_id":  "0x1900",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #25 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_25_sub4":  {
+                                            "series_index":  25,
+                                            "series_id":  "0x1900",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #25 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_26_sub0":  {
+                                            "series_index":  26,
+                                            "series_id":  "0x1A00",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #26 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_26_sub1":  {
+                                            "series_index":  26,
+                                            "series_id":  "0x1A00",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #26 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_26_sub2":  {
+                                            "series_index":  26,
+                                            "series_id":  "0x1A00",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #26 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_26_sub3":  {
+                                            "series_index":  26,
+                                            "series_id":  "0x1A00",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #26 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_26_sub4":  {
+                                            "series_index":  26,
+                                            "series_id":  "0x1A00",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #26 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_27_sub0":  {
+                                            "series_index":  27,
+                                            "series_id":  "0x1B00",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #27 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_27_sub1":  {
+                                            "series_index":  27,
+                                            "series_id":  "0x1B00",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #27 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_27_sub2":  {
+                                            "series_index":  27,
+                                            "series_id":  "0x1B00",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #27 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_27_sub3":  {
+                                            "series_index":  27,
+                                            "series_id":  "0x1B00",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #27 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_27_sub4":  {
+                                            "series_index":  27,
+                                            "series_id":  "0x1B00",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #27 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_28_sub0":  {
+                                            "series_index":  28,
+                                            "series_id":  "0x1C00",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #28 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_28_sub1":  {
+                                            "series_index":  28,
+                                            "series_id":  "0x1C00",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #28 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_28_sub2":  {
+                                            "series_index":  28,
+                                            "series_id":  "0x1C00",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #28 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_28_sub3":  {
+                                            "series_index":  28,
+                                            "series_id":  "0x1C00",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #28 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_28_sub4":  {
+                                            "series_index":  28,
+                                            "series_id":  "0x1C00",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #28 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_29_sub0":  {
+                                            "series_index":  29,
+                                            "series_id":  "0x1D00",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #29 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_29_sub1":  {
+                                            "series_index":  29,
+                                            "series_id":  "0x1D00",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #29 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_29_sub2":  {
+                                            "series_index":  29,
+                                            "series_id":  "0x1D00",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #29 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_29_sub3":  {
+                                            "series_index":  29,
+                                            "series_id":  "0x1D00",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #29 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_29_sub4":  {
+                                            "series_index":  29,
+                                            "series_id":  "0x1D00",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #29 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_30_sub0":  {
+                                            "series_index":  30,
+                                            "series_id":  "0x1E00",
+                                            "customer_sku":  "0x0000",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #30 (待定)",
+                                            "sub_name":  "标准版 (sub0)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_30_sub1":  {
+                                            "series_index":  30,
+                                            "series_id":  "0x1E00",
+                                            "customer_sku":  "0x0001",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #30 (待定)",
+                                            "sub_name":  "衍生子系列 1 (sub1)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_30_sub2":  {
+                                            "series_index":  30,
+                                            "series_id":  "0x1E00",
+                                            "customer_sku":  "0x0002",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #30 (待定)",
+                                            "sub_name":  "衍生子系列 2 (sub2)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_30_sub3":  {
+                                            "series_index":  30,
+                                            "series_id":  "0x1E00",
+                                            "customer_sku":  "0x0003",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #30 (待定)",
+                                            "sub_name":  "衍生子系列 3 (sub3)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        },
+                     "series_30_sub4":  {
+                                            "series_index":  30,
+                                            "series_id":  "0x1E00",
+                                            "customer_sku":  "0x0004",
+                                            "hw_rev":  "0x10",
+                                            "mcu_arch":  "0x0582",
+                                            "series_name":  "预留产品系列 #30 (待定)",
+                                            "sub_name":  "衍生子系列 4 (sub4)",
+                                            "enabled":  false,
+                                            "host":  {
+                                                         "version":  "",
+                                                         "date":  "",
+                                                         "notes":  "",
+                                                         "url":  "",
+                                                         "sha256":  "",
+                                                         "size":  0
+                                                     }
+                                        }
+                 }
+}
