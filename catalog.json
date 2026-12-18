@@ -1,6 +1,6 @@
 {
     "schema_version":  2,
-    "updated":  "2026-12-18 11:00:00",
+    "updated":  "2026-12-18 01:41:39",
     "description":  "TangoInnos 30x5 Series Host-Only Cloud Firmware Catalog",
     "channels":  {
                      "fire2000_sub0":  {
@@ -106,7 +106,7 @@
                                                         "version":  "2.1.3",
                                                         "date":  "2026-12-18",
                                                         "notes":  "• 菜单与编辑按键优化：K2长按进/退菜单，K3长按进编辑，K3短按切下一项\n• AB Quantum 测距结果与 M/Y 单位双向同步对齐\n• 兼容免按电源键全自动 OTA 升级",
-                                                        "url":  "https://raw.githubusercontent.com/181duan0/tangoinnos-firmware/main/firmware/fire4000_sub0/v2.1.3_Tango.hex",
+                                                        "url":  "https://raw.githubusercontent.com/181duan0/tangoinnos-firmware/main/firmware/fire4000_sub0/fire4000_sub0_v2.1.3.hex",
                                                         "sha256":  "41e9fd8840770b2c9bcc208d6ec1bfa4d635f8a5ecd557af714154043f745896",
                                                         "size":  435027
                                                     }
