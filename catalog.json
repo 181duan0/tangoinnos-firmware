@@ -1,6 +1,6 @@
 {
     "schema_version":  2,
-    "updated":  "2026-12-21 18:20:50",
+    "updated":  "2026-12-21 18:33:21",
     "description":  "TangoInnos 30x5 Series Host-Only Cloud Firmware Catalog",
     "channels":  {
                      "fire2000_sub0":  {
@@ -13,12 +13,12 @@
                                            "sub_name":  "标准版 (sub0)",
                                            "enabled":  true,
                                            "host":  {
-                                                        "version":  "0.1.5",
+                                                        "version":  "0.1.6",
                                                         "date":  "2026-12-21",
-                                                        "notes":  "• 更新升级中的显示“UPGRADING”",
-                                                        "url":  "https://raw.githubusercontent.com/181duan0/tangoinnos-firmware/main/firmware/fire2000_sub0/fire2000_sub0_v0.1.5.hex",
-                                                        "sha256":  "5d8c61fc4c08f9454954b42b8c336bfab79a5be59621642fb7ac380a895df92e",
-                                                        "size":  436324
+                                                        "notes":  "• 更新大写UPGRADING和调整间距",
+                                                        "url":  "https://raw.githubusercontent.com/181duan0/tangoinnos-firmware/main/firmware/fire2000_sub0/fire2000_sub0_v0.1.6.hex",
+                                                        "sha256":  "c58b86448fb5f269d393fa0156a833d95caf2f03c2b4c89296bbf3966bdba4da",
+                                                        "size":  437801
                                                     }
                                        },
                      "fire2000_sub1":  {
